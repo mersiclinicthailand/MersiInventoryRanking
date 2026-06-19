@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Mersi Clinic | อันดับคลังที่สูญเสียสูงสุด</title>
+<meta name="description" content="อันดับคลัง/สาขาที่ทำสินค้า-ยาสูญหายมากที่สุด — Mersi Clinic">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3F5838">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mersi Clinic — อันดับคลังที่สูญเสียสูงสุด">
+<meta property="og:description" content="จัดอันดับคลัง/สาขาตามมูลค่าความเสียหาย">
+<meta property="og:site_name" content="Mersi Clinic">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%233F5838'/%3E%3Ctext x='50' y='72' font-size='64' font-family='Arial,sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'DB Helvethaica X';src:url('fonts/DBHelvethaicaX.woff2') format('woff2'),url('fonts/DBHelvethaicaX.ttf') format('truetype');font-weight:300 500;font-display:swap}
+@font-face{font-family:'DB Helvethaica X';src:url('fonts/DBHelvethaicaX-Bold.woff2') format('woff2'),url('fonts/DBHelvethaicaX-Bold.ttf') format('truetype');font-weight:600 900;font-display:swap}
+:root{--g1:#7A9965;--g2:#3F5838;--g3:#EAF0E3;--g4:#C8DBBF;--bg:#F1F2EC;--white:#fff;--dark:#1D2820;--gray:#5E6B60;--lgray:#9AADA0;--border:#D8E2D0;--shadow:0 2px 14px rgba(63,88,56,.10);--radius:14px;--hdr-h:62px;--red:#DC2626}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DB Helvethaica X','DB Helvethaica','Noto Sans Thai',sans-serif;background:var(--bg);color:var(--dark);min-height:100vh;-webkit-font-smoothing:antialiased}
+.hidden{display:none !important}
+.hdr{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:200;box-shadow:0 1px 8px rgba(0,0,0,.06)}
+.hdr-top{display:flex;align-items:center;gap:12px;padding:0 20px;height:var(--hdr-h)}
+.logo{display:flex;flex-direction:column;line-height:1;flex-shrink:0}
+.logo-m{font-size:20px;font-weight:800;color:var(--dark);letter-spacing:-.5px}
+.logo-c{font-size:10px;font-weight:600;color:var(--lgray);letter-spacing:2.5px;text-transform:uppercase;margin-top:2px}
+.hdr-title{text-align:center;flex:1;min-width:0;overflow:hidden}
+.hdr-title h1{font-size:15px;font-weight:700;color:var(--dark);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hdr-title p{font-size:11px;color:var(--gray);margin-top:1px}
+.hdr-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.user-chip{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--dark);background:var(--g3);border-radius:20px;padding:5px 12px 5px 9px;flex-shrink:0}
+.user-chip-dot{width:8px;height:8px;border-radius:50%;background:#22C55E;flex-shrink:0}
+.logout-btn{background:none;border:1.5px solid var(--border);border-radius:8px;padding:5px 11px;font-family:inherit;font-size:11.5px;font-weight:600;color:var(--gray);cursor:pointer;flex-shrink:0;white-space:nowrap}
+.logout-btn:hover{border-color:#EF4444;color:#B91C1C}
+.rbtn{background:var(--g1);color:white;border:none;border-radius:8px;padding:7px 14px;font-family:inherit;font-size:12px;font-weight:600;cursor:pointer;display:flex;align-items:center;gap:5px;white-space:nowrap;flex-shrink:0;min-height:34px}
+.rbtn:hover{background:var(--g2)}
+.rbtn svg{width:13px;height:13px}
+.filter-bar{display:flex;align-items:center;gap:10px;padding:10px 20px;border-top:1px solid var(--border);background:var(--white);overflow-x:auto;scrollbar-width:none}
+.filter-bar::-webkit-scrollbar{display:none}
+.fsel-label{font-size:12px;font-weight:600;color:var(--gray)}
+.fsel{border:1.5px solid var(--border);border-radius:8px;padding:7px 28px 7px 12px;font-family:inherit;font-size:13px;font-weight:500;color:var(--dark);background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%235E6B60' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 8px center;appearance:none;outline:none;cursor:pointer;min-width:160px}
+.fsel:focus{border-color:var(--g1)}
+.main{padding:20px;max-width:1100px;margin:0 auto}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+.sum-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);box-shadow:var(--shadow);padding:16px 18px;text-align:center;position:relative;overflow:hidden}
+.sum-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--g1),var(--g4))}
+.sum-val{font-size:24px;font-weight:800;color:var(--dark);font-variant-numeric:tabular-nums}
+.sum-val.red{color:var(--red)}
+.sum-lbl{font-size:11px;font-weight:600;color:var(--gray);text-transform:uppercase;letter-spacing:.5px;margin-top:4px}
+.rk-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--border);box-shadow:var(--shadow);overflow:hidden}
+.rk-title{padding:16px 20px 12px;font-size:16px;font-weight:800;color:var(--dark);border-bottom:1px solid var(--border)}
+.rk-head,.rk-row{display:grid;grid-template-columns:46px minmax(160px,1fr) 140px 160px;align-items:center;gap:12px;padding:11px 20px}
+.rk-head{background:var(--g2);color:#fff;font-size:12px;font-weight:600}
+.rk-head .rh-num{text-align:right}
+.rk-row{border-bottom:1px solid var(--g3)}
+.rk-row:last-child{border-bottom:none}
+.rk-row:hover{background:#F7FAF5}
+.rk-rank{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-size:13px;font-weight:800;flex-shrink:0}
+.r1{background:#FFD700;color:#5D4B00}.r2{background:#C0C0C0;color:#3a3a3a}.r3{background:#CD7F32;color:#fff}.rn{background:var(--g3);color:var(--g2)}
+.rk-name{font-size:14px;font-weight:600;color:var(--dark);overflow:hidden;text-overflow:ellipsis}
+.rk-name small{display:block;font-size:11px;font-weight:500;color:var(--lgray)}
+.rk-qty{text-align:right;font-size:14px;font-weight:700;color:#B45309;font-variant-numeric:tabular-nums}
+.rk-qty small{color:var(--lgray);font-weight:500;font-size:10px}
+.rk-val{text-align:right;font-size:16px;font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
+.empty-state,.loading{text-align:center;padding:44px;color:var(--lgray);font-size:14px}
+.loading{color:var(--g1)}
+.login-screen{position:fixed;inset:0;background:var(--bg);z-index:10000;display:flex;align-items:center;justify-content:center;padding:20px}
+.login-card{background:var(--white);border-radius:20px;box-shadow:0 8px 40px rgba(63,88,56,.18);padding:40px 32px 36px;width:100%;max-width:380px;display:flex;flex-direction:column;align-items:center;gap:20px}
+.login-logo-m{font-size:36px;font-weight:900;color:var(--dark);letter-spacing:-1.5px;text-align:center}
+.login-logo-c{font-size:11px;font-weight:600;color:var(--lgray);letter-spacing:3px;text-transform:uppercase;margin-top:2px;text-align:center}
+.login-sub{font-size:13.5px;font-weight:600;color:var(--g2);text-align:center;border-top:1px solid var(--border);padding-top:16px;width:100%}
+.login-form{width:100%;display:flex;flex-direction:column;gap:13px}
+.login-label{display:block;font-size:11.5px;font-weight:600;color:var(--gray);margin-bottom:5px}
+.login-input-wrap{position:relative}
+.login-input{width:100%;border:1.5px solid var(--border);border-radius:10px;padding:11px 40px 11px 14px;font-family:inherit;font-size:13.5px;color:var(--dark);background:var(--white);outline:none;-webkit-appearance:none}
+.login-input:focus{border-color:var(--g1);box-shadow:0 0 0 3px rgba(122,153,101,.12)}
+.login-toggle{position:absolute;right:11px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--gray);padding:4px;line-height:0}
+.login-toggle svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.login-btn{background:var(--g2);color:white;border:none;border-radius:10px;padding:13px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;width:100%;margin-top:4px}
+.login-btn:hover{background:var(--g1)}.login-btn:disabled{opacity:.65;cursor:not-allowed}
+.login-err{background:#FEE2E2;color:#B91C1C;border-radius:8px;padding:9px 12px;font-size:12px;font-weight:600;text-align:center;display:none;width:100%}
+.login-err.show{display:block}
+.toast{position:fixed;bottom:20px;right:20px;background:var(--dark);color:white;padding:11px 16px;border-radius:10px;font-size:13px;z-index:9998;transform:translateY(80px);opacity:0;transition:all .3s;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.toast.show{transform:translateY(0);opacity:1}.toast.ok{background:#16A34A}.toast.err{background:#DC2626}
+@media(max-width:680px){.sum{grid-template-columns:1fr 1fr}.rk-head,.rk-row{grid-template-columns:36px 1.2fr 90px 110px;gap:8px;padding:10px 12px}.rk-qty{font-size:12px}.rk-val{font-size:14px}.main{padding:14px}.fsel{min-width:130px}}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-screen" id="loginScreen">
+  <div class="login-card">
+    <div>
+      <div class="login-logo-m">Mersi</div>
+      <div class="login-logo-c">Clinic</div>
+    </div>
+    <div class="login-sub">อันดับคลังที่สูญเสียสูงสุด — เข้าสู่ระบบ</div>
+    <form class="login-form" id="loginForm" autocomplete="on">
+      <div>
+        <label class="login-label" for="lUser">Username</label>
+        <div class="login-input-wrap"><input class="login-input" id="lUser" type="text" autocomplete="username" placeholder="กรอก username" required></div>
+      </div>
+      <div>
+        <label class="login-label" for="lPass">Password</label>
+        <div class="login-input-wrap">
+          <input class="login-input" id="lPass" type="password" autocomplete="current-password" placeholder="กรอก password" required>
+          <button type="button" class="login-toggle" onclick="togglePass()" aria-label="แสดง/ซ่อน"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+        </div>
+      </div>
+      <div class="login-err" id="loginErr"></div>
+      <button type="submit" class="login-btn" id="btnLogin">เข้าสู่ระบบ</button>
+    </form>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="appView" class="hidden">
+  <header class="hdr">
+    <div class="hdr-top">
+      <div class="logo"><div class="logo-m">Mersi</div><div class="logo-c">Clinic</div></div>
+      <div class="hdr-title"><h1>อันดับคลังที่สูญเสียสูงสุด</h1><p>Warehouse Loss Ranking</p></div>
+      <div class="hdr-actions">
+        <div class="user-chip"><span class="user-chip-dot"></span><span id="userChipName">ผู้ใช้</span></div>
+        <button class="logout-btn" onclick="logout()">ออกจากระบบ</button>
+        <button class="rbtn" onclick="loadRanking()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg><span>รีเฟรช</span></button>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <span class="fsel-label">เลือกเดือน:</span>
+      <select class="fsel" id="fMonth" onchange="renderFiltered()"><option value="all">ทุกเดือน</option></select>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="sum">
+      <div class="sum-card"><div class="sum-val" id="sCount">—</div><div class="sum-lbl">จำนวนคลัง</div></div>
+      <div class="sum-card"><div class="sum-val" id="sQty">—</div><div class="sum-lbl">รวมจำนวนที่หาย</div></div>
+      <div class="sum-card"><div class="sum-val red" id="sValue">—</div><div class="sum-lbl">รวมมูลค่าความเสียหาย</div></div>
+    </div>
+
+    <div class="rk-card">
+      <div class="rk-title">จัดอันดับตามมูลค่าความเสียหาย (มาก → น้อย)</div>
+      <div class="rk-head">
+        <div>#</div>
+        <div>คลังที่ตรวจพบ</div>
+        <div class="rh-num">จำนวน</div>
+        <div class="rh-num">มูลค่า (฿)</div>
+      </div>
+      <div id="rkBody"><div class="loading">กำลังโหลด...</div></div>
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbxhGC-Suf0mOj_k6tbjIB1v0OoNP6HdWiQgbclm3MNMi4da5mxi0xdPHQSxRgDaRfMS4Q/exec';
+const TH_MONTHS=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
+
+var TOKEN='', ALL=[];
+function el(id){return document.getElementById(id);}
+function toast(m,t){var x=el('toast');x.textContent=m;x.className='toast '+(t||'ok')+' show';setTimeout(function(){x.classList.remove('show');},4000);}
+function baht(n){return '฿'+Math.round(n||0).toLocaleString('en-US');}
+function monthLabel(key){if(!key)return'-';var p=key.split('-');return TH_MONTHS[parseInt(p[1])-1]+' '+(parseInt(p[0])+543);}
+function togglePass(){var i=el('lPass');i.type=i.type==='password'?'text':'password';}
+
+// LOGIN (ใช้ user เดิมทั้งหมด)
+el('loginForm').addEventListener('submit', async function(ev){
+  ev.preventDefault();
+  var btn=el('btnLogin'), u=el('lUser').value.trim(), p=el('lPass').value;
+  el('loginErr').classList.remove('show'); btn.disabled=true; btn.textContent='กำลังเข้าสู่ระบบ...';
+  try{
+    var res=await fetch(WEBAPP_URL+'?action=login&u='+encodeURIComponent(u)+'&p='+encodeURIComponent(p),{cache:'no-store'});
+    var j=await res.json();
+    if(j&&j.success){
+      TOKEN=j.token; sessionStorage.setItem('mersi_inv_tok',TOKEN); sessionStorage.setItem('mersi_inv_user',j.user||u);
+      enterApp(j.user||u); loadRanking();
+    }else{
+      el('loginErr').textContent=(j&&j.error)||'เข้าสู่ระบบไม่สำเร็จ'; el('loginErr').classList.add('show');
+      el('lPass').value=''; el('lPass').focus(); btn.disabled=false; btn.textContent='เข้าสู่ระบบ';
+    }
+  }catch(e){
+    el('loginErr').textContent='เชื่อมต่อไม่ได้ — ตรวจสอบ URL หรือสิทธิ์การเข้าถึง (Anyone)'; el('loginErr').classList.add('show');
+    btn.disabled=false; btn.textContent='เข้าสู่ระบบ';
+  }
+});
+function enterApp(name){ el('userChipName').textContent=name; el('loginScreen').classList.add('hidden'); el('appView').classList.remove('hidden'); }
+function logout(){
+  TOKEN=''; ALL=[]; sessionStorage.removeItem('mersi_inv_tok'); sessionStorage.removeItem('mersi_inv_user');
+  el('appView').classList.add('hidden'); el('loginScreen').classList.remove('hidden');
+  el('lPass').value=''; var b=el('btnLogin'); b.disabled=false; b.textContent='เข้าสู่ระบบ';
+}
+
+// LOAD (ทุกคนเห็นทุกคลัง)
+async function loadRanking(){
+  el('rkBody').innerHTML='<div class="loading">กำลังโหลด...</div>';
+  try{
+    var res=await fetch(WEBAPP_URL+'?action=ranking&token='+encodeURIComponent(TOKEN),{cache:'no-store'});
+    var j=await res.json();
+    if(!j||!j.success){
+      if(j&&j.error==='Unauthorized'){ toast('เซสชันหมดอายุ กรุณาเข้าสู่ระบบใหม่','err'); logout(); return; }
+      el('rkBody').innerHTML='<div class="empty-state">โหลดข้อมูลไม่สำเร็จ</div>'; return;
+    }
+    ALL=j.rows||[];
+    buildMonths();
+    renderFiltered();
+    toast('โหลดสำเร็จ '+ALL.length.toLocaleString()+' รายการ','ok');
+  }catch(e){ el('rkBody').innerHTML='<div class="empty-state">เชื่อมต่อไม่ได้</div>'; }
+}
+
+// สร้าง dropdown เดือน
+function buildMonths(){
+  var months=Array.from(new Set(ALL.map(function(r){return r.monthKey;}).filter(Boolean))).sort().reverse();
+  var sel=el('fMonth'), cur=sel.value;
+  sel.innerHTML='<option value="all">ทุกเดือน</option>';
+  months.forEach(function(m){ var o=document.createElement('option'); o.value=m; o.textContent=monthLabel(m); sel.appendChild(o); });
+  if(months.indexOf(cur)>-1) sel.value=cur;
+}
+
+// กรองเดือน → รวมยอดตามคลัง → เรียง → แสดง
+function renderFiltered(){
+  var mo=el('fMonth').value;
+  var disp = (mo==='all') ? ALL : ALL.filter(function(r){return r.monthKey===mo;});
+
+  var m={};
+  disp.forEach(function(r){
+    var wh=r.warehouse||'(ไม่ระบุคลัง)';
+    if(!m[wh]) m[wh]={warehouse:wh,branchCode:r.branchCode,count:0,qty:0,value:0};
+    m[wh].count+=1; m[wh].qty+=r.qty; m[wh].value+=r.value;
+  });
+  var items=Object.keys(m).map(function(k){return m[k];}).sort(function(a,b){return b.value-a.value;});
+
+  // summary
+  var totV=0,totQ=0; items.forEach(function(it){totV+=it.value;totQ+=it.qty;});
+  el('sCount').textContent=items.length.toLocaleString();
+  el('sQty').textContent=totQ.toLocaleString();
+  el('sValue').textContent=baht(totV);
+
+  if(!items.length){ el('rkBody').innerHTML='<div class="empty-state">ไม่มีข้อมูลในเดือนนี้</div>'; return; }
+  el('rkBody').innerHTML=items.map(function(it,i){
+    var rc=i===0?'r1':i===1?'r2':i===2?'r3':'rn';
+    return '<div class="rk-row">'+
+      '<div><span class="rk-rank '+rc+'">'+(i+1)+'</span></div>'+
+      '<div class="rk-name">'+it.warehouse+(it.branchCode?'<small>'+it.branchCode+'</small>':'')+'</div>'+
+      '<div class="rk-qty">'+it.qty.toLocaleString()+'<small> ('+it.count+' ครั้ง)</small></div>'+
+      '<div class="rk-val">'+baht(it.value)+'</div>'+
+    '</div>';
+  }).join('');
+}
+
+// auto-login จาก session เดิม (ถ้ามี)
+window.addEventListener('DOMContentLoaded',function(){
+  var t=sessionStorage.getItem('mersi_inv_tok'), u=sessionStorage.getItem('mersi_inv_user');
+  if(t){ TOKEN=t; enterApp(u||'ผู้ใช้'); loadRanking(); }
+  else { setTimeout(function(){el('lUser').focus();},150); }
+});
+</script>
+</body>
+</html>
